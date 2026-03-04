@@ -28,3 +28,14 @@ python src/sv_scraper/main.py
 
 - `src/sv_scraper/` – main package (scraping, calculations, CSV export)
 - Configuration and targets will be documented here once added.
+
+## Pushing to GitHub
+
+Create a new repository on GitHub (e.g. named `SV-Scraper`), then:
+
+```bash
+git remote add origin https://github.com/YOUR_USERNAME/SV-Scraper.git
+git push -u origin main
+```
+
+Replace `YOUR_USERNAME` with your GitHub username.
